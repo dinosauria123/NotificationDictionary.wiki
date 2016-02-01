@@ -4,7 +4,17 @@ Kindle Fire の辞書ファイル名とパス一覧
 
 ---
 
-Fire HD 10 (2015)  
+Fire HD 10 (2015)
+
+---
+
+Fire (2015) "KFFOWI"
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/dictionaries/B005FNK020_JP-JP.mobi
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/dictionaries/B005FNK002_Shogakukan_EJ.mobi
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/dictionaries/B003WUYRGI_ODE_KCP.mobi
 
 ---
 
