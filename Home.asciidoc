@@ -40,7 +40,13 @@ Fire HD 7 (2014)
 
 ---
 
-Kindle Fire HDX 8.9" (2013)
+Kindle Fire HDX 8.9" (2013) "KFAPWA" "KFAPWI"
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/dictionaries/Shogagkukan_JJ.mobi
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/dictionaries/Shogakukan_EJ.mobi
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/Books/B003ODIZL6/B003ODIZL6_EBOK.prc"
 
 ---
 
