@@ -1,11 +1,15 @@
 Welcome to the NotificationDictionary wiki!
 
-Kindle Fire の辞書ファイル名とパス一覧
+Kindle Fire の辞書ファイル名とパス一覧（大辞泉、プログレッシブ英和中辞典、Oxford Dictionary of English の順）
 
 ---
 
-Fire HD 10 (2015)
+Fire HD 10 (2015) "KFTBWI"
 
+---
+
+Fire HD 8 (2015) "KFMEWI"
+ 
 ---
 
 Fire (2015) "KFFOWI"
@@ -26,19 +30,15 @@ Fire (2015) "KFFOWI"
 
 ---
 
-Fire HD 8 (2015) 
+Fire HDX 8.9 (2014) "KFSAWA" "KFSAWI"
  
 ---
 
-Fire HDX 8.9 (2014) 
- 
----
-
-Fire HD 6 (2014)
+Fire HD 6 (2014) "KFARWI"
 
 ---
 
-Fire HD 7 (2014)
+Fire HD 7 (2014) "KFASWI"
 
 ---
 
@@ -62,22 +62,22 @@ Kindle Fire HDX 7" (2013) "KFTHWA" "KFTHWI"
 
 ---
 
-Kindle Fire HD 7" (2013)
+Kindle Fire HD 7" (2013) "KFSOWI"
 
 ---
 
-Kindle Fire HD 8.9" (2012)
+Kindle Fire HD 8.9" (2012) "KFJWA" "KFJWI"
 
 ---
 
-Kindle Fire HD 7" (2012)
+Kindle Fire HD 7" (2012) "KFTT"
 
 ---
 
-Kindle Fire (2012)
+Kindle Fire (2012) "KFOT"
 
 ---
 
-Kindle Fire (2011)
+Kindle Fire (2011) "Kindle Fire"
 
 ---
