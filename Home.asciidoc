@@ -16,6 +16,14 @@ Fire (2015) "KFFOWI"
 
 /storage/sdcard0/Android/data/com.amazon.kindle/files/dictionaries/B003WUYRGI_ODE_KCP.mobi
 
+または
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/Books/B005FNK020/B005FNK020_EBOK.prc
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/Books/B005FNK002/B005FNK002_EBOK.prc
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/Books/B003WUYRGI/B003WUYRGI_EBOK.prc
+
 ---
 
 Fire HD 8 (2015) 
@@ -24,12 +32,6 @@ Fire HD 8 (2015)
 
 Fire HDX 8.9 (2014) 
  
-/storage/sdcard0/Android/data/com.amazon.kindle/files/dictionaries/Shogakukan_EJ.mobi
-  
-/storage/sdcard0/Android/data/com.amazon.kindle/files/dictionaries/Shogagkukan_JJ.mobi 
- 
-/sdcard/Android/data/com.amazon.kindle/files/Books/B003ODIZL6/B003ODIZL6_EBOK.prc  
-
 ---
 
 Fire HD 6 (2014)
@@ -50,7 +52,13 @@ Kindle Fire HDX 8.9" (2013) "KFAPWA" "KFAPWI"
 
 ---
 
-Kindle Fire HDX 7" (2013)
+Kindle Fire HDX 7" (2013) "KFTHWA" "KFTHWI"
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/Books/B005FNK020/B005FNK020_EBOK.prc
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/Books/B005FNK002/B005FNK002_EBOK.prc
+
+/storage/sdcard0/Android/data/com.amazon.kindle/files/Books/B003WUYRGI/B003WUYRGI_EBOK.prc
 
 ---
 
